@@ -1,0 +1,148 @@
+.studyhub-app {
+  max-width: 1280px;
+  min-height: 100vh;
+  margin: 0;
+  padding: 30px 24px 0 32px;
+  background: #dfe1e0;
+  color: #111;
+  box-sizing: border-box;
+}
+
+.app-header {
+  margin-bottom: 28px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: clamp(2.8rem, 4vw, 5rem);
+  line-height: 1;
+  letter-spacing: -0.08em;
+  font-weight: 700;
+  color: #111;
+}
+
+.welcome-text {
+  margin: 28px 0 0;
+  font-size: clamp(1.15rem, 1.5vw, 2rem);
+  line-height: 1.4;
+  color: #111;
+}
+
+.profile-panel,
+.task-panel {
+  margin-top: 18px;
+}
+
+.profile-panel h2,
+.task-title {
+  margin: 0 0 18px;
+  font-size: clamp(1.8rem, 2vw, 3rem);
+  line-height: 1.2;
+  font-weight: 700;
+  color: #111;
+}
+
+.detail-row {
+  display: flex;
+  gap: 8px;
+  margin: 0 0 8px;
+  font-size: clamp(1.1rem, 1.4vw, 1.8rem);
+  line-height: 1.5;
+  color: #111;
+}
+
+.label {
+  min-width: 92px;
+  font-weight: 400;
+  color: #111;
+}
+
+.task-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 18px;
+}
+
+.task-form input {
+  width: 170px;
+  height: 34px;
+  padding: 0 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  background: #f6f6f6;
+  font-size: 1rem;
+}
+
+.task-form button,
+.delete-btn {
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.task-form button {
+  height: 34px;
+  padding: 0 14px;
+  background: #1f6feb;
+  color: #fff;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 460px;
+  margin: 0 0 10px;
+  font-size: clamp(1rem, 1.3vw, 1.5rem);
+  line-height: 1.5;
+  color: #111;
+}
+
+.task-check {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.task-check input {
+  width: 16px;
+  height: 16px;
+  accent-color: #1f6feb;
+}
+
+.task-text {
+  color: #111;
+}
+
+.task-text.done {
+  text-decoration: line-through;
+  color: #111;
+}
+
+.delete-btn {
+  margin-left: 12px;
+  background: transparent;
+  color: #111;
+  padding: 0;
+  font-size: 0.8rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
